@@ -1,3 +1,3 @@
-llama/cublasLt64_13.dll filter=lfs diff=lfs merge=lfs -text
-llama/ggml-cuda.dll filter=lfs diff=lfs merge=lfs -text
-models/qwen/qwen2.5-3b-instruct-q4_k_m.gguf filter=lfs diff=lfs merge=lfs -text
+AI/llama/cublasLt64_13.dll filter=lfs diff=lfs merge=lfs -text
+AI/llama/ggml-cuda.dll filter=lfs diff=lfs merge=lfs -text
+AI/models/qwen/qwen2.5-3b-instruct-q4_k_m.gguf filter=lfs diff=lfs merge=lfs -text
