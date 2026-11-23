@@ -1,9 +1,11 @@
-import { Routes, Route } from "react-router-dom";
+import { Routes, Route, Navigate } from "react-router-dom";
 
-import Login from "../pages/Login";
-import Register from "../pages/Register";
+import Login from "../pages/login";
+import ProtectedRoute from "../auth/ProtectedRoute";
+import ChangePassword from '../pages/ChangePassword';
 import Dashboard from "../pages/Dashboard";
 import Chat from "../pages/Chat";
+import Documents from '../pages/Documents';
 import NotFound from "../pages/NotFound";
 
 function AppRoutes() {
@@ -13,11 +15,14 @@ function AppRoutes() {
 
       <Route path="/login" element={<Login />} />
 
-      <Route path="/register" element={<Register />} />
+      <Route path="/register" element={<Navigate to="/login" replace />} />
 
-      <Route path="/dashboard" element={<Dashboard />} />
-
-      <Route path="/chat" element={<Chat />} />
+      <Route element={<ProtectedRoute />}>
+        <Route path="/change-password" element={<ChangePassword />} />
+        <Route path="/dashboard" element={<Dashboard />} />
+        <Route path="/chat" element={<Chat />} />
+        <Route path="/documents" element={<Documents />} />
+      </Route>
 
       <Route path="*" element={<NotFound />} />
     </Routes>

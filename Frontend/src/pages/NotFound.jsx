@@ -7,7 +7,7 @@ export default function NotFound() {
 
       <p className="mt-3">Page introuvable</p>
 
-      <Link to="/login" className="text-blue-600 mt-4">
+      <Link to="/login" className="text-olive-600 mt-4">
         Retour à la connexion
       </Link>
     </div>
